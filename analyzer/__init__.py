@@ -1,0 +1,2 @@
+def bilinear():
+    return None

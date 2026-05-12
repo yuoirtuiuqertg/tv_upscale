@@ -1,0 +1,8 @@
+name: base_algoritfm
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - opencv
+  - cupy
+prefix: /home/ivan/miniconda3/envs/base_algoritfm
